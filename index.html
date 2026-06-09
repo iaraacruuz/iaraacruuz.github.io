@@ -1,199 +1,555 @@
 <!DOCTYPE html>
-<html lang="en">
-    <head> 
-        <meta charset="UTF-8">
-        <meta name="viewport" content="width=device-width, initial-scale=1.0">
-        <title>Portafolio Iara Zoe</title>
-        <link rel="stylesheet" href="style.css">
-        <script src="https://kit.fontawesome.com/af30778d50.js" crossorigin="anonymous"></script>
-    </head>
-    <body>
-        
-        <background-size: cover;></background-size:>
-        <header>
-            <nav id="navbar">
-                <div class="logo">Iara <span>Zoe</span> <span>Pasquario</span> <span>Cruz</span></div>
-                <ul class="nav-links">
-                    <li><a href="#inicio">Inicio</a></li>
-                    <li><a href="#experiencia">Experiencia</a></li>
-                    <li><a href="#proyectos">Proyectos</a></li>
-                </ul>
-            </nav>
-        </header>
-        <main>
-            <section id="inicio" class="hero">
-                <div class="hero-content">
-                    <div class="hero-text"></div>
-                    <h1>Iara Zoe Pasquario Cruz</h1>
-                    <h1>Desarrolladora Web Full Stack</h1>
-                    <p>Apasionada por crear experiencias web unicas y funcionales, siempre buscando aprender nuevas tecnologias y herramientas, mejorando mis habilidades</p>
-                    <div class="social-links">
-                        <a href="https://github.com/iaraacruuz" target="_blank"><i class="fab fa-github"></i></a>
-                        <a href="https://www.linkedin.com/in/iara-zoe-pasquario-cruz/" target="_blank"><i class="fab fa-linkedin"></i></a>
-                        <a href="mailto:marabelcruz@hotmail.com" target="_blank"><i class="fas fa-envelope"></i></a> 
-                    </div>
-                    <a href="mailto:marabelcruz@hotmail.com" class="btn">Contáctame</a>
-                    <div class="hero-image">
-                        <img src="imagenes\IMG_3264 (4).JPG" alt="profile image">
-                    </div>
-                </div>
-            </section>
-            <section id="experiencia" class="experiencia">
-                <h2 class="section-title">Experiencia Laboral</h2>
-                <div class="timeline">
-                    <div class="timeline-item">
-                        <div class="timeline-content">
-                            <span class="date">Septiembre 2023-Abril 2024</span>
-                            <h3>Auxiliar Informatica</h3>
-                            <h4>Empresa Tecnologica:YPF S.A</h4>
-                            <p>Pasante en el area de INFRAESTRUCTURA DE CIBERSEGURIDAD</p>
-                            <p>Manejo de automatizaciones con Microsoft Power Automate</p>
-                            <p>Manejo de reportes y métricas con Microsoft PowerBi</p>
-                            <ul class="skills">
-                                <li>Power Automate</li>
-                                <li>PowerBi</li>
-                            </ul>
-                        </div>
-                    </div>
-                </div>
-                <div class="timeline">
-                    <div class="timeline-item">
-                        <div class="timeline-content">
-                            <span class="date"> Noviembre 2024 - Actualidad</span>
-                            <h3>Banca Digital- Centro de Atencion al Usuario</h3>
-                            <h4>Empresa Tecnologica:Banco de la Nación Argentina</h4>
-                            <p>Solucion y monitoreo de incidentes</p>
-                            <p>Mejora de procedimientos en plataformas de banca en linea: Softaware Jira,etc</p>
-                            <p>Atencion a consultas vinculadas con servicios digitales de la institución</p>
-                            <ul class="skills">
-                                <li>Jira</li>
-                                <li>Excel</li>
-                            </ul>
-                        </div>
-                    </div>
-                </div>
-            </section>
-            <section id="proyectos" class="projects">
-                <h2 class="section-title">Proyectos Destacados (GitHub)</h2>
-                <div class="projects-container">
-                    
-                    <div class="project-card">
-                        <div class="project-img">
-                            <img src="imagenes/fruteria.png" alt="Proyecto Tienda de Frutas">
-                        </div>
-                        <div class="project-info">
-                            <h3>Tienda de Frutas (Vanilla JS)</h3>
-                            <p>Frontend interactivo para gestión de productos, con lógica de carrito de compras, filtros dinámicos y persistencia de datos (localStorage).</p>
-                            <div class="project-tech">
-                                <span>HTML</span>
-                                <span>CSS</span>
-                                <span>JAVASCRIPT</span>
-                            </div>
-                            <div class="project-links">
-                                <a href="https://github.com/iaraacruuz/IaraZoePasquarioCruz-parcial1-progra32025.git" target="_blank"><i class="fas fa-link"></i>Demo</a>
-                                <a href="https://github.com/iaraacruuz/IaraZoePasquarioCruz-parcial1-progra32025.git" target="_blank"><i class="fab fa-github"></i>Código</a>
-                            </div>
-                        </div>
-                    </div>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Iara Zoe Pasquario Cruz</title>
+<link rel="stylesheet" href="style.css">
+<script src="https://kit.fontawesome.com/af30778d50.js" crossorigin="anonymous"></script>
+</head>
+<body>
+<!-- Navegacion y controles -->
+<header class="topbar">
+    <div class="brand">Iara Zoe Pasquario Cruz</div>
+    <nav class="topnav" id="topnav">
+        <a href="#about" data-i18n="navAbout">About</a>
+        <a href="#experience" data-i18n="navExperience">Experience</a>
+        <a href="#projects" data-i18n="navProjects">Projects</a>
+        <a href="#contact" data-i18n="navContact">Contact</a>
+    </nav>
+    <div class="controls">
+        <button class="menu-toggle" id="menuToggle" aria-label="Open navigation">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+        <div class="lang-switch">
+            <button class="lang-btn active" data-lang="es">ES</button>
+            <button class="lang-btn" data-lang="en">EN</button>
+        </div>
+        <button id="themeToggle" class="theme-btn" aria-label="Toggle theme">
+            <i class="fa-solid fa-moon"></i>
+        </button>
+    </div>
+</header>
 
-                    <div class="project-card">
-                        <div class="project-img">
-                            <img src="imagenes/chicassuoer.jpg" alt="Videojuego Chicas Superpoderosas">
-                        </div>
-                        <div class="project-info">
-                            <h3>Video Juego Chicas Superpoderosas</h3>
-                            <p>Videojuego 2D diseñado didácticamente, demostrando habilidades en lógica de juegos y desarrollo con Python y Pygame.</p>
-                            <div class="project-tech">
-                                <span>PYTHON</span>
-                                <span>PYGAME</span>
-                                <span>BASE DE DATOS</span>
-                            </div>
-                            <div class="project-links">
-                                <a href="[AQUI VA EL LINK DE DEMO DE PYGAME]" target="_blank"><i class="fas fa-link"></i>Demo</a>
-                                <a href="[AQUI VA EL LINK DE REPOSITORIO DE PYGAME]" target="_blank"><i class="fab fa-github"></i>Código</a>
-                            </div>
-                        </div>
-                    </div>
-
-                    <div class="project-card">
-                        <div class="project-img">
-                            <img src="imagenes/juegos.png" alt="Sala de Juegos Angular"> 
-                        </div>
-                        <div class="project-info">
-                            <h3>Sala de Juegos (Angular/TypeScript)</h3>
-                            <p>Portal de juegos interactivos desarrollado en Angular para Laboratorio IV (UTN). Demuestra dominio de SPA, ruteo y componentes.</p>
-                            <div class="project-tech">
-                                <span>ANGULAR</span>
-                                <span>TYPESCRIPT</span>
-                                <span>HTML</span>
-                            </div>
-                            <div class="project-links">
-                                <a href="https://github.com/iaraacruuz/SALA-DE-JUEGOS---LABO-IV--PASQUARIO-CRUZ.git" target="_blank"><i class="fas fa-link"></i>Demo</a>
-                                <a href="https://github.com/iaraacruuz/SALA-DE-JUEGOS---LABO-IV--PASQUARIO-CRUZ.git" target="_blank"><i class="fab fa-github"></i>Código</a>
-                            </div>
-                        </div>
-                    </div>
-
-                    <div class="project-card">
-                        <div class="project-img">
-                            <img src="imagenes/borbotones.jpg" alt="App Restaurante PPS">
-                        </div>
-                        <div class="project-info">
-                            <h3>App de Restaurante (PPS Grupal)</h3>
-                            <p>Proyecto Full-Stack de Prácticas Profesionales (PPS). Aplicación tipo PedidosYa, destacando desarrollo en equipo y metodologías ágiles.</p>
-                            <div class="project-tech">
-                                <span>ANGULAR</span>
-                                <span>NODE.JS</span>
-                                <span>MYSQL</span>
-                            </div>
-                            <div class="project-links">
-                                <a href="https://github.com/ARESLautaro95estudio/LosBorbotones-2025.git" target="_blank"><i class="fas fa-link"></i>Demo</a>
-                                <a href="https://github.com/ARESLautaro95estudio/LosBorbotones-2025.git" target="_blank"><i class="fab fa-github"></i>Código</a>
-                            </div>
-                        </div>
-                    </div>
-
-                    <div class="project-card">
-                        <div class="project-img">
-                            <img src="imagenes/csharp.png" alt="Gestor de Datos C#">
-                        </div>
-                        <div class="project-info">
-                            <h3>Gestor de Datos (C# / .NET)</h3>
-                            <p>Proyecto de C# que demuestra mi dominio en la Programación Orientada a Objetos (POO) y lógica de aplicación para la gestión de datos. (Laboratorio II UTN)</p>
-                            <div class="project-tech">
-                                <span>C#</span>
-                                <span>.NET</span>
-                                <span>SQL</span>
-                            </div>
-                            <div class="project-links">
-                                <a href="https://github.com/iaraacruuz/laboratorio_2_Parcial2.git" target="_blank"><i class="fab fa-github"></i>Código</a>
-                            </div>
-                        </div>
-                    </div>
-                    
-                </div>
-            </section>
-
-            <section id="contacto" class="contact">
-                <h2 class="section-title">Contacto</h2>
-                <p>Estoy disponible para nuevos desafíos. Hablemos sobre tu próximo proyecto.</p>
-                <div class="contact-details">
-                    <p>
-                        <i class="fas fa-envelope"></i> 
-                        <a href="mailto:marabelcruz@hotmail.com">marabelcruz@hotmail.com</a>
-                    </p>
-                </div>
-            </section>
-        </main>
-        <footer>
-            <div class="footer-content">
-                <p>&copy; 2025 Iara Zoe Pasquario Cruz - Todos los derechos reservados</p>
-                <div class="social-links">
-                    <a href="https://github.com/iaraacruuz" target="_blank"><i class="fab fa-github"></i></a>
-                    <a href="https://www.linkedin.com/in/iara-zoe-pasquario-cruz/" target="_blank"><i class="fab fa-linkedin"></i></a>
-                    <a href="mailto:marabelcruz@hotmail.com" target="_blank"><i class="fas fa-envelope"></i></a>
-                </div>
+<main>
+    <!-- Seccion principal con presentacion -->
+    <section class="hero">
+        <div class="hero-copy">
+            <span class="eyebrow" data-i18n="eyebrow">Hola, soy</span>
+            <h1>Iara Zoe<br>Pasquario Cruz</h1>
+            <p class="hero-role" data-i18n="heroRole">Software Developer</p>
+            <p class="hero-text" data-i18n="subtitle">
+                Me llamo Iara Zoe, tengo 22 años y soy estudiante avanzada de la Tecnicatura en Programación en la UTN FRA. Tengo experiencia en soporte IT, gestión de incidencias y desarrollo de software. Me apasiona la tecnología, el aprendizaje constante y participar en proyectos que me permitan seguir creciendo profesionalmente.
+            </p>
+            <div class="hero-actions">
+                <a class="btn btn-primary" href="https://github.com/iaraacruuz" target="_blank" data-i18n="github">GitHub</a>
+                <a class="btn btn-outline" href="https://www.linkedin.com/in/iara-zoe-pasquario-cruz/" target="_blank" data-i18n="linkedin">LinkedIn</a>
             </div>
-        </footer>
-    </body>
+            <div class="hero-tags">
+                <span data-i18n="tag1">Full Stack</span>
+                <span data-i18n="tag2">IT Support</span>
+                <span data-i18n="tag3">QA & Testing</span>
+            </div>
+        </div>
+        <div class="hero-image">
+            <div class="image-frame">
+                <img src="imagenes\perfil.png" alt="Iara Zoe Pasquario Cruz" onerror="this.onerror=null; this.src='imagenes/IMG_3264 (4).JPG';">
+            </div>
+        </div>
+    </section>
+
+    <!-- Seccion sobre mi -->
+    <section id="about" class="section about">
+        <div class="section-header">
+            <span class="section-label" data-i18n="aboutLabel">Get to know</span>
+            <h2 data-i18n="aboutTitle">About Me</h2>
+        </div>
+        <div class="about-summary">
+            <div class="about-text">
+                <p data-i18n="aboutText">
+                    Soy estudiante avanzada de Programación con experiencia en soporte IT, gestión de incidencias y validación de sistemas. Durante mi trayectoria participé en proyectos de desarrollo Full Stack y trabajé brindando soporte técnico a usuarios, utilizando herramientas como Jira, SQL y tecnologías web. Actualmente busco seguir desarrollándome profesionalmente en áreas de QA, soporte técnico y desarrollo de software.
+                </p>
+            </div>
+            <div class="info-cards">
+                <article class="info-card">
+                    <span class="card-label" data-i18n="expLabel3">Experience</span>
+                    <h3 data-i18n="expCard1Title">Academia ForIT</h3>
+                    <p data-i18n="expCard1Pos">Full Stack Developer<br>Mayo 2026 — Actualidad</p>
+                    <div class="card-details">
+                        <p data-i18n="expCard1D1">Desarrollo colaborativo de una plataforma web.</p>
+                        <p data-i18n="expCard1D2">Implementación de APIs REST y consultas SQL.</p>
+                        <p data-i18n="expCard1D3">Trabajo con React, Next.js, Node.js, TypeScript y PostgreSQL.</p>
+                        <p data-i18n="expCard1D4">Uso de Git/GitHub, testing funcional y metodologías ágiles.</p>
+                    </div>
+                </article>
+                <article class="info-card">
+                    <span class="card-label" data-i18n="expLabel1">Experience</span>
+                    <h3 data-i18n="expCard2Title">Banco Nación Argentina</h3>
+                    <p data-i18n="expCard2Pos">Help Desk IT<br>Noviembre 2024 — Febrero 2026</p>
+                    <div class="card-details">
+                        <p data-i18n="expCard2D1">Gestión y seguimiento de incidencias mediante Jira.</p>
+                        <p data-i18n="expCard2D2">Soporte técnico remoto a usuarios.</p>
+                        <p data-i18n="expCard2D3">Registro, seguimiento y resolución de tickets.</p>
+                        <p data-i18n="expCard2D4">Validación básica de sistemas y administración de usuarios.</p>
+                    </div>
+                </article>
+                <article class="info-card">
+                    <span class="card-label" data-i18n="expLabel2">Experience</span>
+                    <h3 data-i18n="expCard3Title">YPF S.A.</h3>
+                    <p data-i18n="expCard3Pos">Pasante de Infraestructura en Ciberseguridad<br>Septiembre 2023 — Abril 2024</p>
+                    <div class="card-details">
+                        <p data-i18n="expCard3D1">Automatización de procesos con Power Automate.</p>
+                        <p data-i18n="expCard3D2">Creación de dashboards y reportes en Power BI.</p>
+                        <p data-i18n="expCard3D3">Análisis de datos operativos y soporte al área de infraestructura.</p>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- Seccion de experiencia y habilidades -->
+    <section id="experience" class="section">
+        <div class="section-header">
+            <span class="section-label" data-i18n="expLabel">Explora mi experiencia</span>
+            <h2 data-i18n="expTitle">Experiencia</h2>
+        </div>
+        <div class="cards-grid">
+            <article class="skill-card skill-languages">
+                <h3 data-i18n="langTitle">Lenguajes</h3>
+                <ul>
+                    <li>JavaScript</li>
+                    <li>TypeScript</li>
+                    <li>Python</li>
+                    <li>C#</li>
+                    <li>SQL</li>
+                    <li>PHP</li>
+                    <li>C++</li>
+                </ul>
+            </article>
+            <article class="skill-card skill-tech">
+                <h3 data-i18n="techTitle">Frameworks y Tecnologías</h3>
+                <ul>
+                    <li>React</li>
+                    <li>Angular</li>
+                    <li>Next.js</li>
+                    <li>Node.js</li>
+                    <li>.NET</li>
+                    <li>HTML</li>
+                    <li>CSS</li>
+                    <li>GraphQL</li>
+                </ul>
+            </article>
+            <article class="skill-card skill-tools">
+                <h3 data-i18n="toolsTitle">Herramientas</h3>
+                <ul>
+                    <li>Git</li>
+                    <li>GitHub</li>
+                    <li>Jira</li>
+                    <li>Power BI</li>
+                    <li>Power Automate</li>
+                    <li>AWS</li>
+                    <li>MySQL</li>
+                    <li>SQL Server</li>
+                </ul>
+            </article>
+            <article class="skill-card skill-support">
+                <h3 data-i18n="qaSupportTitle">QA & Soporte IT</h3>
+                <ul>
+                    <li><span data-i18n="qaSupportIncidents">Gestión de Incidentes</span></li>
+                    <li><span data-i18n="qaSupportHelpDesk">Help Desk</span></li>
+                    <li><span data-i18n="qaSupportIT">Soporte Técnico</span></li>
+                    <li><span data-i18n="qaSupportValidation">Validación de Sistemas</span></li>
+                    <li><span data-i18n="qaSupportJira">Jira</span></li>
+                    <li><span data-i18n="qaSupportUsers">Atención a Usuarios</span></li>
+                </ul>
+            </article>
+        </div>
+    </section>
+
+    <!-- Proyectos principales -->
+    <section id="projects" class="section">
+        <div class="section-header">
+            <span class="section-label" data-i18n="projectsLabel">Some of my</span>
+            <h2 data-i18n="projectsTitle">Projects</h2>
+        </div>
+        <div class="project-grid">
+            <article class="project-card project-carousel-card">
+                <div class="project-image carousel" data-carousel="clinica">
+                    <button class="carousel-button prev" aria-label="Previous image">‹</button>
+                    <div class="carousel-track">
+                        <img class="carousel-item active" src="imagenes/Clinica/home_clinica.png" alt="Página Web Clínica - home">
+                        <img class="carousel-item" src="imagenes/Clinica/inicio_clinica.png" alt="Página Web Clínica - inicio">
+                        <img class="carousel-item" src="imagenes/Clinica/gestion_usuarios (2).png" alt="Página Web Clínica - gestión de usuarios">
+                        <img class="carousel-item" src="imagenes/Clinica/horarios_atencion.png" alt="Página Web Clínica - horarios">
+                        <img class="carousel-item" src="imagenes/Clinica/mis_turnos.png" alt="Página Web Clínica - mis turnos">
+                        <img class="carousel-item" src="imagenes/Clinica/mis_pacientes (2).png" alt="Página Web Clínica - mis pacientes">
+                        <img class="carousel-item" src="imagenes/Clinica/perfil_profesional.png" alt="Página Web Clínica - perfil profesional">
+                        <img class="carousel-item" src="imagenes/Clinica/solicitar_turno (2).png" alt="Página Web Clínica - solicitar turno">
+                        <img class="carousel-item" src="imagenes/Clinica/admin_encuestas.png" alt="Página Web Clínica - admin encuestas">
+                    </div>
+                    <button class="carousel-button next" aria-label="Next image">›</button>
+                    <div class="carousel-dots"></div>
+                </div>
+                <div class="project-copy">
+                    <h3 data-i18n="project1Title">Página Web Clínica</h3>
+                    <p data-i18n="project1Desc">Sitio institucional y sistema de gestión de turnos</p>
+                    <a class="btn btn-primary" href="https://github.com/iaraacruuz/Clinica-LABOIV" target="_blank" data-i18n="viewCode">Ver Código</a>
+                </div>
+            </article>
+            <article class="project-card project-carousel-card">
+                <div class="project-image carousel" data-carousel="restaurant">
+                    <button class="carousel-button prev" aria-label="Previous image">‹</button>
+                    <div class="carousel-track">
+                        <img class="carousel-item active" src="imagenes/restaurante_borbotones/home_app.png" alt="App Restaurante la Trufa Dorada - home">
+                        <img class="carousel-item" src="imagenes/restaurante_borbotones/login_app.png" alt="App Restaurante la Trufa Dorada - login">
+                        <img class="carousel-item" src="imagenes/restaurante_borbotones/login_anonimo.png" alt="App Restaurante la Trufa Dorada - login anónimo">
+                        <img class="carousel-item" src="imagenes/restaurante_borbotones/registro_app.png" alt="App Restaurante la Trufa Dorada - registro">
+                        <img class="carousel-item" src="imagenes/restaurante_borbotones/productos_app.png" alt="App Restaurante la Trufa Dorada - productos">
+                        <img class="carousel-item" src="imagenes/restaurante_borbotones/pedido_vista.png" alt="App Restaurante la Trufa Dorada - vista de pedido">
+                        <img class="carousel-item" src="imagenes/restaurante_borbotones/pedido_delivey.png" alt="App Restaurante la Trufa Dorada - pedido delivery">
+                        <img class="carousel-item" src="imagenes/restaurante_borbotones/mapa_delivery.png" alt="App Restaurante la Trufa Dorada - mapa delivery">
+                        <img class="carousel-item" src="imagenes/restaurante_borbotones/inicio_app.png" alt="App Restaurante la Trufa Dorada - inicio">
+                        <img class="carousel-item" src="imagenes/restaurante_borbotones/encuestas_app.png" alt="App Restaurante la Trufa Dorada - encuestas">
+                        <img class="carousel-item" src="imagenes/restaurante_borbotones/sala_consultas.png" alt="App Restaurante la Trufa Dorada - sala de consultas">
+                        <img class="carousel-item" src="imagenes/restaurante_borbotones/juegos_app.png" alt="App Restaurante la Trufa Dorada - juegos">
+                    </div>
+                    <button class="carousel-button next" aria-label="Next image">›</button>
+                    <div class="carousel-dots"></div>
+                </div>
+                <div class="project-copy">
+                    <h3 data-i18n="project2Title">App Restaurante la Trufa Dorada</h3>
+                    <p data-i18n="project2Desc">Aplicación de restaurante con menú, pedidos y delivery</p>
+                    <a class="btn btn-primary" href="https://github.com/ARESLautaro95estudio/LosBorbotones-2025" target="_blank" data-i18n="viewCode">Ver Código</a>
+                </div>
+            </article>
+            <article class="project-card">
+                <div class="project-image">
+                    <img src="imagenes/csharp.png" alt="Gestor de Datos">
+                </div>
+                <div class="project-copy">
+                    <h3 data-i18n="project3Title">Gestor de Datos</h3>
+                    <p data-i18n="project3Desc">C# · .NET · SQL</p>
+                </div>
+            </article>
+        </div>
+    </section>
+
+    <!-- Informacion de contacto -->
+    <section id="contact" class="section contact">
+        <div class="section-header">
+            <span class="section-label" data-i18n="contactLabel">¿Tenés un proyecto o una oportunidad?</span>
+            <h2 data-i18n="contactTitle">Me encantaría conversar</h2>
+        </div>
+        <p class="contact-text" data-i18n="contactText">iarazoecruz@hotmail.com<br>CABA, Buenos Aires, Argentina</p>
+    </section>
+</main>
+
+<script>
+// Traducciones para español e ingles
+const i18n = {
+    en: {
+        navAbout: 'About',
+        navExperience: 'Experience',
+        navProjects: 'Projects',
+        navContact: 'Contact',
+        eyebrow: "Hi, I'm",
+        heroRole: 'Software Developer',
+        subtitle: 'My name is Iara, I am 22 years old and an advanced Programming student. I have experience in IT support, incident management and software development. I am passionate about technology, continuous learning, and participating in projects that help me grow professionally.',
+        github: 'GitHub',
+        viewCode: 'View Code',
+        linkedin: 'LinkedIn',
+        tag1: 'Full Stack',
+        tag2: 'IT Support',
+        tag3: 'QA & Testing',
+        aboutLabel: 'About Me',
+        aboutTitle: 'About Me',
+        aboutText: 'I am an advanced Programming student with experience in IT support, incident management and systems validation. During my career I participated in Full Stack development projects and provided technical support to users, using tools like Jira, SQL and web technologies. I am currently looking to continue growing professionally in QA, technical support and software development.',
+        expLabel: 'Explore my experience',
+        expTitle: 'Experience',
+        expLabel1: 'Experience',
+        expCompany1: 'Banco Nación Argentina',
+        expDetails1: 'Help Desk IT<br>November 2024 — February 2026',
+        expLabel2: 'Experience',
+        expCompany2: 'YPF S.A.',
+        expDetails2: 'Internship in Cybersecurity Infrastructure<br>September 2023 — April 2024',
+        expLabel3: 'Experience',
+        expCompany3: 'Academia forIT',
+        expDetails3: 'Full Stack Developer<br>May 2026 — Present',
+        langTitle: 'Programming Languages',
+        techTitle: 'Tools & Technologies',
+        toolsTitle: 'Tools',
+        projectsLabel: 'Some of my',
+        projectsTitle: 'Projects',
+        project1Title: 'Clinic Web Platform',
+        project1Desc: 'Clinic Online is a responsive web app for registering patients and specialists, managing medical appointments and displaying care profiles. Built with TypeScript, SCSS and HTML/CSS on the frontend, Node.js on the backend and Supabase as database; hosted on Firebase.',
+        qaSupportTitle: 'QA & IT Support',
+        qaSupportIncidents: 'Incident Management',
+        qaSupportHelpDesk: 'Help Desk',
+        qaSupportIT: 'Technical Support',
+        qaSupportValidation: 'Systems Validation',
+        qaSupportJira: 'Jira',
+        qaSupportUsers: 'User Support',
+        project2Title: 'La Trufa Dorada Restaurant App',
+        project2Desc: 'La Trufa Dorada is an Android app created by the Los Borbotones team to manage customers, tables, orders, reservations and delivery. Developed with login, QR scanning and Supabase for data management.',
+        project3Title: 'Data Manager',
+        project3Desc: 'C# · .NET · SQL',
+        contactLabel: "Let's connect",
+        contactTitle: 'Contact',
+        contactText: 'iarazoecruz@hotmail.com<br>CABA, Buenos Aires, Argentina',
+        expCard1Title: 'Academia ForIT',
+        expCard1Pos: 'Full Stack Developer<br>May 2026 — Present',
+        expCard1D1: 'Collaborative development of a web platform.',
+        expCard1D2: 'Implementation of REST APIs and SQL queries.',
+        expCard1D3: 'Work with React, Next.js, Node.js, TypeScript and PostgreSQL.',
+        expCard1D4: 'Use of Git/GitHub, functional testing and agile methodologies.',
+        expCard2Title: 'Banco Nación Argentina',
+        expCard2Pos: 'Help Desk IT<br>November 2024 — February 2026',
+        expCard2D1: 'Incident management and tracking via Jira.',
+        expCard2D2: 'Remote technical support to users.',
+        expCard2D3: 'Ticket registration, tracking and resolution.',
+        expCard2D4: 'Basic systems validation and user administration.',
+        expCard3Title: 'YPF S.A.',
+        expCard3Pos: 'Cybersecurity Infrastructure Intern<br>September 2023 — April 2024',
+        expCard3D1: 'Process automation with Power Automate.',
+        expCard3D2: 'Creation of dashboards and reports in Power BI.',
+        expCard3D3: 'Analysis of operational data and support to the infrastructure area.'
+    },
+    es: {
+        navAbout: 'Sobre mí',
+        navExperience: 'Experiencia',
+        navProjects: 'Proyectos',
+        navContact: 'Contacto',
+        eyebrow: 'Hola, soy',
+        heroRole: 'Software Developer',
+        subtitle: 'Me llamo Iara Zoe, tengo 22 años y soy estudiante avanzada de la Tecnicatura en Programación en la UTN FRA. Tengo experiencia en soporte IT, gestión de incidencias y desarrollo de software. Me apasiona la tecnología, el aprendizaje constante y participar en proyectos que me permitan seguir creciendo profesionalmente.',
+        github: 'GitHub',
+        viewCode: 'Ver Código',
+        linkedin: 'LinkedIn',
+        tag1: 'Full Stack',
+        tag2: 'Soporte IT',
+        tag3: 'QA & Testing',
+        aboutLabel: 'Conóceme',
+        aboutTitle: 'Sobre mí',
+        aboutText: 'Soy estudiante avanzada de Programación con experiencia en soporte IT, gestión de incidencias y validación de sistemas. Durante mi trayectoria participé en proyectos de desarrollo Full Stack y trabajé brindando soporte técnico a usuarios, utilizando herramientas como Jira, SQL y tecnologías web. Actualmente busco seguir desarrollándome profesionalmente en áreas de QA, soporte técnico y desarrollo de software.',
+        expLabel: 'Explora mi experiencia',
+        expTitle: 'Experiencia',
+        expLabel1: 'Experiencia',
+        expCompany1: 'Banco Nación Argentina',
+        expDetails1: 'Help Desk IT<br>Noviembre 2024 — Febrero 2026',
+        expLabel2: 'Experiencia',
+        expCompany2: 'YPF S.A.',
+        expDetails2: 'Pasante de Infraestructura en Ciberseguridad<br>Septiembre 2023 — Abril 2024',
+        expLabel3: 'Experiencia',
+        expCompany3: 'Academia ForIT',
+        expDetails3: 'Full Stack Developer<br>Mayo 2026 — Actualidad',
+        langTitle: 'Lenguajes',
+        techTitle: 'Frameworks y Tecnologías',
+        toolsTitle: 'Herramientas',
+        projectsLabel: 'Algunos de mis',
+        projectsTitle: 'Proyectos',
+        project1Title: 'Página Web Clínica',
+        project1Desc: 'Clínica Online es una página web responsiva para registrar pacientes y especialistas, gestionar turnos médicos y mostrar perfiles de atención. Construida con TypeScript, SCSS y HTML/CSS en el frontend, Node.js en el backend y Supabase como base de datos; alojada en Firebase.',
+        qaSupportTitle: 'QA & Soporte IT',
+        qaSupportIncidents: 'Gestión de Incidentes',
+        qaSupportHelpDesk: 'Help Desk',
+        qaSupportIT: 'Soporte Técnico',
+        qaSupportValidation: 'Validación de Sistemas',
+        qaSupportJira: 'Jira',
+        qaSupportUsers: 'Atención a Usuarios',
+        project2Title: 'App Restaurante la Trufa Dorada',
+        project2Desc: 'La Trufa Dorada es una app Android creada por el equipo Los Borbotones para gestionar clientes, mesas, pedidos, reservas y delivery. Desarrollada con login, escaneo QR y Supabase para la gestión de datos.',
+        project3Title: 'Gestor de Datos',
+        project3Desc: 'C# · .NET · SQL',
+        expCard1Title: 'Academia ForIT',
+        expCard1Pos: 'Full Stack Developer<br>Mayo 2026 — Actualidad',
+        expCard1D1: 'Desarrollo colaborativo de una plataforma web.',
+        expCard1D2: 'Implementación de APIs REST y consultas SQL.',
+        expCard1D3: 'Trabajo con React, Next.js, Node.js, TypeScript y PostgreSQL.',
+        expCard1D4: 'Uso de Git/GitHub, testing funcional y metodologías ágiles.',
+        expCard2Title: 'Banco Nación Argentina',
+        expCard2Pos: 'Help Desk IT<br>Noviembre 2024 — Febrero 2026',
+        expCard2D1: 'Gestión y seguimiento de incidencias mediante Jira.',
+        expCard2D2: 'Soporte técnico remoto a usuarios.',
+        expCard2D3: 'Registro, seguimiento y resolución de tickets.',
+        expCard2D4: 'Validación básica de sistemas y administración de usuarios.',
+        expCard3Title: 'YPF S.A.',
+        expCard3Pos: 'Pasante de Infraestructura en Ciberseguridad<br>Septiembre 2023 — Abril 2024',
+        expCard3D1: 'Automatización de procesos con Power Automate.',
+        expCard3D2: 'Creación de dashboards y reportes en Power BI.',
+        expCard3D3: 'Análisis de datos operativos y soporte al área de infraestructura.',
+        contactLabel: '¿Tenés un proyecto o una oportunidad?',
+        contactTitle: 'Me encantaría conversar',
+        contactText: 'iarazoecruz@hotmail.com<br>CABA, Buenos Aires, Argentina'
+    }
+};
+
+// Elementos y botones del DOM
+const langElements = document.querySelectorAll('[data-i18n]');
+const languageButtons = document.querySelectorAll('.lang-btn');
+const themeToggle = document.getElementById('themeToggle');
+
+// Cambiar idioma dinamicamente
+const setLanguage = (lang) => {
+    document.documentElement.lang = lang;
+    langElements.forEach(el => {
+        const key = el.dataset.i18n;
+        const value = i18n[lang][key];
+        if (value !== undefined) {
+            el.innerHTML = value;
+        }
+    });
+    languageButtons.forEach(btn => btn.classList.toggle('active', btn.dataset.lang === lang));
+};
+
+// Cambiar tema claro/oscuro
+const setTheme = (theme) => {
+    document.body.dataset.theme = theme;
+    themeToggle.innerHTML = theme === 'dark' ? '<i class="fa-solid fa-sun"></i>' : '<i class="fa-solid fa-moon"></i>';
+};
+
+// Listeners para cambiar idioma
+languageButtons.forEach(button => {
+    button.addEventListener('click', () => setLanguage(button.dataset.lang));
+});
+
+// Toggle menu mobile
+const menuToggle = document.getElementById('menuToggle');
+const topnav = document.getElementById('topnav');
+
+menuToggle.addEventListener('click', () => {
+    const isOpen = topnav.classList.toggle('open');
+    menuToggle.setAttribute('aria-expanded', isOpen);
+});
+
+themeToggle.addEventListener('click', () => {
+    setTheme(document.body.dataset.theme === 'dark' ? 'light' : 'dark');
+});
+
+const initCarousels = () => {
+    document.querySelectorAll('.project-card.project-carousel-card .carousel').forEach(carousel => {
+        const track = carousel.querySelector('.carousel-track');
+        const items = Array.from(track.querySelectorAll('.carousel-item'));
+        const dots = carousel.querySelector('.carousel-dots');
+        let currentIndex = 0;
+        let autoplayId = null;
+        const isTouch = ('ontouchstart' in window) || (navigator.maxTouchPoints && navigator.maxTouchPoints > 0);
+
+        const updateCarousel = (index) => {
+            currentIndex = index;
+            track.style.transform = `translateX(-${index * 100}%)`;
+            dots.querySelectorAll('.carousel-dot').forEach((dot, dotIndex) => {
+                dot.classList.toggle('active', dotIndex === index);
+            });
+        };
+
+        items.forEach((item, index) => {
+            const dot = document.createElement('button');
+            dot.type = 'button';
+            dot.className = `carousel-dot${index === 0 ? ' active' : ''}`;
+            dot.setAttribute('aria-label', `Go to image ${index + 1}`);
+            dot.addEventListener('click', () => updateCarousel(index));
+            dots.appendChild(dot);
+        });
+
+        const prevButton = carousel.querySelector('.carousel-button.prev');
+        const nextButton = carousel.querySelector('.carousel-button.next');
+
+        if (prevButton) {
+            prevButton.addEventListener('click', () => {
+                updateCarousel((currentIndex - 1 + items.length) % items.length);
+            });
+        }
+
+        if (nextButton) {
+            nextButton.addEventListener('click', () => {
+                updateCarousel((currentIndex + 1) % items.length);
+            });
+        }
+
+        const startAutoplay = () => {
+            if (autoplayId) clearInterval(autoplayId);
+            autoplayId = setInterval(() => {
+                updateCarousel((currentIndex + 1) % items.length);
+            }, 4000);
+        };
+
+        const stopAutoplay = () => {
+            if (autoplayId) {
+                clearInterval(autoplayId);
+                autoplayId = null;
+            }
+        };
+
+        carousel.addEventListener('mouseenter', () => {
+            stopAutoplay();
+        });
+
+        carousel.addEventListener('mouseleave', () => {
+            startAutoplay();
+        });
+
+        // keyboard accessibility: left/right
+        carousel.addEventListener('keydown', (e) => {
+            if (e.key === 'ArrowLeft') prevButton && prevButton.click();
+            if (e.key === 'ArrowRight') nextButton && nextButton.click();
+        });
+
+        // init
+        updateCarousel(0);
+        startAutoplay();
+
+    });
+};
+
+// Inicializar pagina
+setLanguage('es');
+setTheme('light');
+initCarousels();
+
+// Zoom interactivo en imagenes de proyectos
+const initInteractiveImageZooms = () => {
+    // Detectar si es dispositivo tactil
+    const isTouch = ('ontouchstart' in window) || (navigator.maxTouchPoints && navigator.maxTouchPoints > 0);
+    if (isTouch) return; // skip on touch devices
+
+    // Configurar zoom con escala 2x en hover
+    const attachZoom = (img) => {
+        const container = img.closest('.project-image') || img.parentElement;
+        if (!container) return;
+        container.style.overflow = 'hidden';
+        img.style.transition = 'transform 300ms cubic-bezier(.2,.8,.2,1)';
+        img.style.willChange = 'transform';
+        img.style.transform = 'scale(1)';
+        img.style.transformOrigin = 'center center';
+
+        // Calcular posicion del cursor para transform-origin dinamico
+        const update = (e) => {
+            const rect = img.getBoundingClientRect();
+            const x = e.clientX - rect.left;
+            const y = e.clientY - rect.top;
+            const px = (x / rect.width) * 100;
+            const py = (y / rect.height) * 100;
+            img.style.transformOrigin = `${px}% ${py}%`;
+            img.style.transform = 'scale(2)';
+        };
+
+        // Reset a escala normal
+        const reset = () => {
+            img.style.transform = 'scale(1)';
+            img.style.transformOrigin = 'center center';
+        };
+
+        img.addEventListener('mousemove', update);
+        img.addEventListener('mouseenter', update);
+        img.addEventListener('mouseleave', reset);
+    };
+
+    document.querySelectorAll('.project-image:not(.carousel) img, .project-card.project-carousel-card .carousel-item').forEach(attachZoom);
+};
+
+initInteractiveImageZooms();
+</script>
+</body>
 </html>
